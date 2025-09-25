@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | Jordan Lao</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Librería de iconos Devicon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <style>
+    /* Ajuste rápido para mostrar 3 columnas en dos filas */
+    .lenguajes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      justify-items: center;
+    }
+    .lenguajes-grid .card {
+      text-align: center;
+      padding: 15px;
+    }
+    .lenguajes-grid i {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Jordan Lao</h1>
+      <p>Estudiante en Senati | Desarrollador Web full stack</p>
+      <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#lenguajes">Lenguajes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <img src="img/Con mi amor.png" alt="Foto de Jordan">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy estudiante de Senati y desarrollador web con experiencia en 
+        <strong>Visual Studio Code, MySQL y estructura MVC</strong>.
+        Me interesa la tecnología, el software libre y el trabajo con datos
+        para proyectos de investigación como los del IIAP.
+      </p>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section">
+    <div class="container">
+      <h2>Proyectos</h2>
+      <div class="proyectos-grid">
+        <div class="card">
+          <h3>Registro de Consumo Agua/Luz</h3>
+          <p>App en Visual Studio Code + MySQL para registrar consumos domiciliarios.</p>
+        </div>
+        <div class="card">
+          <h3>Sitio Web Turístico</h3>
+          <p>Proyecto para taller sobre Red Hat Enterprise Linux y turismo amazónico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== LENGUAJES ======== -->
+  <section id="lenguajes" class="section">
+    <div class="container">
+      <h2>Lenguajes</h2>
+      <div class="lenguajes-grid">
+
+        <!-- Primera fila -->
+        <div class="card">
+          <i class="devicon-python-plain colored"></i>
+          <h3>Python</h3>
+          <p>Ideal para IA, ciencia de datos, web y automatización.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-javascript-plain colored"></i>
+          <h3>JavaScript</h3>
+          <p>Lenguaje clave para crear sitios web interactivos y dinámicos.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-html5-plain colored"></i>
+          <h3>HTML5</h3>
+          <p>Estándar para estructurar contenido en la web.</p>
+        </div>
+
+        <!-- Segunda fila -->
+        <div class="card">
+          <i class="devicon-css3-plain colored"></i>
+          <h3>CSS3</h3>
+          <p>Da estilo y diseño a las páginas web.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-mysql-plain colored"></i>
+          <h3>MySQL</h3>
+          <p>Base de datos relacional ampliamente usada en aplicaciones web.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-php-plain colored"></i>
+          <h3>PHP</h3>
+          <p>Backend muy popular para desarrollo web dinámico.</p>
+        </div>
+
+        <!-- Lenguajes nuevos (fila extra opcional) -->
+        <div class="card">
+          <i class="devicon-csharp-plain colored"></i>
+          <h3>C#</h3>
+          <p>Usado en desarrollo de videojuegos (Unity) y aplicaciones de escritorio.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-java-plain colored"></i>
+          <h3>Java</h3>
+          <p>Lenguaje robusto para aplicaciones empresariales, móviles y web.</p>
+        </div>
+
+        <div class="card">
+          <i class="devicon-typescript-plain colored"></i>
+          <h3>TypeScript</h3>
+          <p>Superconjunto de JavaScript que añade tipado estático y escalabilidad.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2>Contacto</h2>
+      <form id="form-contacto">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Jordan Lao – IIAP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

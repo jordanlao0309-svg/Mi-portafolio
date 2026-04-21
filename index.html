@@ -4,155 +4,186 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafolio | Jordan Mauricio Lao Guerra</title>
+  <title>Jordan Lao Portafolio</title>
   <link rel="stylesheet" href="style.css">
   <!-- Librería de iconos Devicon -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-  <style>
-    /* Ajuste rápido para mostrar 3 columnas en dos filas */
-    .lenguajes-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      justify-items: center;
-    }
-
-    .lenguajes-grid .card {
-      text-align: center;
-      padding: 15px;
-    }
-
-    .lenguajes-grid i {
-      font-size: 48px;
-      margin-bottom: 10px;
-    }
-  </style>
 </head>
 
 <body>
+  <!-- Fondo animado moderno -->
+  <div class="bg-blur-circles">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+    <div class="circle circle-3"></div>
+  </div>
+
   <header>
-    <div class="container">
-      <h1>Jordan Lao</h1>
-      <p>Estudiante en Senati | Desarrollador Web full stack</p>
+    <div class="container animate-on-load slide-down">
+      <h1 class="glitch-text" data-text="Jordan Mauricio Lao Guerra">Jordan Mauricio Lao Guerra</h1>
+      <p class="subtitle">Estudiante de Ingeniería de Software con IA en Senati | Desarrollador Web y Móvil</p>
       <nav>
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
-        <a href="#lenguajes">Lenguajes</a>
+        <a href="#lenguajes">Tecnologías</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
-  <section id="sobre-mi" class="section">
-    <div class="container">
-      <img src="img/Con mi amor.png" alt="Foto de Jordan">
-      <h2>Sobre mí</h2>
-      <p>
-        Soy estudiante de Senati y desarrollador web con experiencia en
-        <strong>Visual Studio Code, MySQL y estructura MVC</strong>.
-        Me interesa la tecnología, el software libre y el trabajo con datos
-        para proyectos de investigación como los del IIAP.
-      </p>
-    </div>
-  </section>
-
-  <section id="proyectos" class="section">
-    <div class="container">
-      <h2>Proyectos</h2>
-      <div class="proyectos-grid">
-        <div class="card">
-          <h3>Registro de Consumo Agua/Luz</h3>
-          <p>App en Visual Studio Code + MySQL para registrar consumos domiciliarios.</p>
-        </div>
-        <div class="card">
-          <h3>Sitio Web Turístico</h3>
-          <p>Proyecto para taller sobre Red Hat Enterprise Linux y turismo amazónico.</p>
+  <main>
+    <section id="sobre-mi" class="section">
+      <div class="container glass-panel fade-up hidden">
+        <div class="sobre-mi-content">
+          <div class="profile-img-container">
+            <img src="img/Con mi amor.png" alt="Foto de Jordan" id="profile-pic">
+          </div>
+          <div class="sobre-mi-texto">
+            <h2>Sobre mí</h2>
+            <p>
+              Soy estudiante de la carrera de <strong>Ingeniería de Software con IA en SENATI</strong> y desarrollador 
+              con experiencia construyendo aplicaciones web y móviles modernas. Me apasiona trabajar con tecnologías como 
+              <strong>Kotlin, Flutter, React Native</strong>, así como con la arquitectura MVC y bases de datos relacionales como MySQL.
+            </p>
+            <p>
+              Tengo fuerte interés en la integración de Inteligencia Artificial, el uso de software libre y el procesamiento de datos
+              para proyectos de investigación (como los del IIAP). Busco aprender continuamente y ofrecer experiencias de usuario óptimas.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ======== LENGUAJES ======== -->
-  <section id="lenguajes" class="section">
-    <div class="container">
-      <h2>Lenguajes</h2>
-      <div class="lenguajes-grid">
-
-        <!-- Primera fila -->
-        <div class="card">
-          <i class="devicon-python-plain colored"></i>
-          <h3>Python</h3>
-          <p>Ideal para IA, ciencia de datos, web y automatización.</p>
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2 class="section-title fade-up hidden">Mis Proyectos</h2>
+        <div class="proyectos-grid">
+          <div class="card glass-card fade-up hidden delay-1">
+            <div class="card-content">
+              <h3>App de Voluntariados IIAP</h3>
+              <p>Creación de una aplicación móvil con React Native para la gestión del programa de voluntariados del Instituto de Investigaciones de la Amazonía Peruana (IIAP).</p>
+              <div class="tech-tags">
+                <span>React Native</span>
+                <span>Móvil</span>
+              </div>
+            </div>
+          </div>
+          <div class="card glass-card fade-up hidden delay-2">
+            <div class="card-content">
+              <h3>Visor 360 y Fotogramas</h3>
+              <p>Página web interactiva con la implementación de visores de imágenes panorámicas 360 grados y galerías de fotogramas, ofreciendo una experiencia inmersiva.</p>
+              <div class="tech-tags">
+                <span>Web Dev</span>
+                <span>360° View</span>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="card">
-          <i class="devicon-javascript-plain colored"></i>
-          <h3>JavaScript</h3>
-          <p>Lenguaje clave para crear sitios web interactivos y dinámicos.</p>
-        </div>
-
-        <div class="card">
-          <i class="devicon-html5-plain colored"></i>
-          <h3>HTML5</h3>
-          <p>Estándar para estructurar contenido en la web.</p>
-        </div>
-
-        <!-- Segunda fila -->
-        <div class="card">
-          <i class="devicon-css3-plain colored"></i>
-          <h3>CSS3</h3>
-          <p>Da estilo y diseño a las páginas web.</p>
-        </div>
-
-        <div class="card">
-          <i class="devicon-mysql-plain colored"></i>
-          <h3>MySQL</h3>
-          <p>Base de datos relacional ampliamente usada en aplicaciones web.</p>
-        </div>
-
-        <div class="card">
-          <i class="devicon-php-plain colored"></i>
-          <h3>PHP</h3>
-          <p>Backend muy popular para desarrollo web dinámico.</p>
-        </div>
-
-        <!-- Lenguajes nuevos (fila extra opcional) -->
-        <div class="card">
-          <i class="devicon-csharp-plain colored"></i>
-          <h3>C#</h3>
-          <p>Usado en desarrollo de videojuegos (Unity) y aplicaciones de escritorio.</p>
-        </div>
-
-        <div class="card">
-          <i class="devicon-java-plain colored"></i>
-          <h3>Java</h3>
-          <p>Lenguaje robusto para aplicaciones empresariales, móviles y web.</p>
-        </div>
-
-        <div class="card">
-          <i class="devicon-typescript-plain colored"></i>
-          <h3>TypeScript</h3>
-          <p>Superconjunto de JavaScript que añade tipado estático y escalabilidad.</p>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contacto" class="section">
-    <div class="container">
-      <h2>Contacto</h2>
-      <form id="form-contacto">
-        <input type="text" placeholder="Nombre" required>
-        <input type="email" placeholder="Correo" required>
-        <textarea placeholder="Mensaje" required></textarea>
-        <button type="submit">Enviar</button>
-      </form>
-    </div>
-  </section>
+    <section id="lenguajes" class="section">
+      <div class="container">
+        <h2 class="section-title fade-up hidden">Herramientas y Tecnologías</h2>
+        <div class="lenguajes-grid">
+          
+          <!-- Nuevas tecnologías móviles -->
+          <div class="card glass-card fade-up hidden">
+            <i class="devicon-kotlin-plain colored floating"></i>
+            <h3>Kotlin</h3>
+            <p>Desarrollo nativo moderno para Android Studio.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-1">
+            <i class="devicon-flutter-plain colored floating"></i>
+            <h3>Flutter</h3>
+            <p>Creación de apps multiplataforma con interfaces hermosas.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-2">
+            <i class="devicon-react-original colored floating"></i>
+            <h3>React Native</h3>
+            <p>Desarrollo de apps móviles con la potencia de React y JavaScript.</p>
+          </div>
+
+          <!-- Web y Backend -->
+          <div class="card glass-card fade-up hidden">
+            <i class="devicon-python-plain colored floating"></i>
+            <h3>Python</h3>
+            <p>Ideal para IA, ciencia de datos, web y automatización.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-1">
+            <i class="devicon-javascript-plain colored floating"></i>
+            <h3>JavaScript</h3>
+            <p>Lenguaje clave para interacciones web dinámicas.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-2">
+            <i class="devicon-typescript-plain colored floating"></i>
+            <h3>TypeScript</h3>
+            <p>Superconjunto de JavaScript con tipado estático.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden">
+            <i class="devicon-html5-plain colored floating"></i>
+            <h3>HTML5 & CSS3</h3>
+            <p>Maquetación web y diseños responsivos.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-1">
+            <i class="devicon-mysql-plain colored floating"></i>
+            <h3>MySQL</h3>
+            <p>Administración y consultas a bases relacionales.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-2">
+            <i class="devicon-php-plain colored floating"></i>
+            <h3>PHP</h3>
+            <p>Backend popular para el desarrollo web dinámico.</p>
+          </div>
+          
+          <div class="card glass-card fade-up hidden">
+            <i class="devicon-java-plain colored floating"></i>
+            <h3>Java</h3>
+            <p>Desarrollo empresarial robusto y aplicaciones móviles.</p>
+          </div>
+
+          <div class="card glass-card fade-up hidden delay-1">
+            <i class="devicon-csharp-plain colored floating"></i>
+            <h3>C#</h3>
+            <p>Desarrollo de apps y videojuegos multiplataforma.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container fade-up hidden">
+        <div class="glass-panel contact-panel">
+          <h2 class="section-title">Contáctame</h2>
+          <form id="form-contacto">
+            <div class="input-group">
+              <input type="text" placeholder="Nombre completo" required>
+            </div>
+            <div class="input-group">
+              <input type="email" placeholder="Correo electrónico" required>
+            </div>
+            <div class="input-group">
+              <textarea placeholder="Deja tu mensaje aquí..." required rows="4"></textarea>
+            </div>
+            <button class="glow-button" type="submit">Enviar Mensaje <i class="devicon-telegram-plain"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>© 2025 Jordan Lao – IIAP</p>
+    <div class="container">
+      <p>© 2025 Jordan Lao – SENATI & IIAP | Desarrollado con 💻 e 🧠</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
